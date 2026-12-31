@@ -205,3 +205,10 @@ Import `monitoring/zclaw-dashboard.json` for a pre-built dashboard.
 
 ### Alerts
 Example Prometheus rules in `monitoring/alerts.yml`.
+
+
+## 🚧 Pre-release Notice
+This is v0.x, API will break without prior notice.
+Do not use in critical production.
+## 📄 License
+MIT
