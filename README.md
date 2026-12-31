@@ -187,3 +187,21 @@ Direct serial benchmark (host round trip + first response time). If firmware log
 ## License
 
 MIT
+
+
+## Monitoring
+
+zclaw exposes Prometheus metrics at `/actuator/prometheus`.
+
+### Key Metrics
+- `http_server_requests_seconds` — request latency (p50/p95/p99)
+- `http_server_requests_total` — request count by status code
+- `database_connections_active` — connection pool utilization
+- `jvm_memory_used_bytes` — heap usage
+- `zclaw_items_created_total` — business metric
+
+### Grafana Dashboard
+Import `monitoring/zclaw-dashboard.json` for a pre-built dashboard.
+
+### Alerts
+Example Prometheus rules in `monitoring/alerts.yml`.
